@@ -8,6 +8,11 @@ terraform plan
 terraform apply
 ```
 
+## Infrastructure Cheap Option 1
+- IPv4 public subnet only
+- Without NAT
+- Without ALB
+
 ## TODO
 
 * Default terraform module
